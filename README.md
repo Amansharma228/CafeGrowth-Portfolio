@@ -6,6 +6,10 @@
 
 > The hosted demo runs on a free cloud instance and may take a minute to wake up. It uses fictional demo customers, not real customer records.
 
+## Product showcase
+
+![Urban Brew Café customer website featuring the digital menu and rewards](cafegrowth-demo.jpg)
+
 ## Project overview
 
 CafeGrowth combines a customer-facing digital menu and QR-based rewards experience with an owner dashboard. The goal is to help small hospitality businesses manage customer engagement and measure promotional activity through a single web application.
@@ -59,6 +63,10 @@ The frontend and backend are served through a single HTTPS application. The API 
 - **Public demo isolation:** Fictional customer fixtures and a dedicated demo database separate the hosted showcase from real business data.
 - **Testing:** The demo-hardening development checkpoint passed 29 automated server tests. The demonstration was verified using browser and API flows, including mobile access.
 - **Deployment:** The application is hosted on Render with a cloud PostgreSQL database on Neon.
+
+## Selected code samples
+
+[View safe frontend source excerpts and an AI skill example](CODE-SAMPLES.md).
 
 ## AI skill development
 
