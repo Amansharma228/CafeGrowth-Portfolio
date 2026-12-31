@@ -25,6 +25,13 @@ This public repository documents the engineering work and demonstration features
 | Coupon signup and redemption | Coupon verification and duplicate redemption prevention |
 | Promotional consent preferences | Campaign planning and simulated execution history |
 
+## Campaign management and automation
+
+- Configure marketing campaigns and filter eligible customers using promotional consent preferences.
+- Schedule simulated birthday greetings, festival promotions and coupon-expiry reminders.
+- Record simulated executions and recipient history, with safeguards against duplicate execution for the same event.
+- The scheduler and campaign workflows are demonstrated with fictional customer data; actual WhatsApp and SMS delivery is not integrated.
+
 ## Tech stack
 
 | Layer | Technologies |
